@@ -1,1 +1,1 @@
-(c)2014 Rove Monteux
+&copy; 2014 Rove Monteux
