@@ -1,8 +1,17 @@
+_Tor_ makes it possible for users to hide their locations while offering various kinds of services, such as web publishing or an instant messaging server. Using _Tor_ "rendezvous points," other _Tor_ users can connect to these hidden services, each without knowing the other's network identity.
+
+A _hidden service_ needs to advertise its existence in the _Tor_ network before clients will be able to contact it.
+
+More information on _Hidden Services_: [https://www.torproject.org/docs/hidden-services.html.en](https://www.torproject.org/docs/hidden-services.html.en)
+
+
 
 ```java
+NetLayer torLayer = null;
 TorNetLayerUtil torNetLayerUtil = null;
 
     try {
+                torLayer = NetFactory.getInstance().getNetLayerById(NetLayerIDs.TOR_OVER_TLS_OVER_TCPIP);
 		torNetLayerUtil = TorNetLayerUtil.getInstance();
 		File directory = new File("service"); 
 		if (!(directory.exists())) {
