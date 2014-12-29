@@ -4,7 +4,7 @@ A _hidden service_ needs to advertise its existence in the _Tor_ network before 
 
 More information on _Hidden Services_: [https://www.torproject.org/docs/hidden-services.html.en](https://www.torproject.org/docs/hidden-services.html.en)
 
-
+The following snippet connects to the _Tor_ network, starts a _Hidden Service server socket_, advertise its address, and waits for a client connection. On connection, it displays the request and disconnects the client.
 
 ```java
 NetLayer torLayer = null;
